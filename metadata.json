@@ -1,0 +1,5 @@
+{
+  "name": "Starship 3D Visualization",
+  "description": "A 3D interactive model of the Starship rocket stack using React Three Fiber.",
+  "requestFramePermissions": []
+}
